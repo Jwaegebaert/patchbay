@@ -1,0 +1,25 @@
+# Real config and secrets
+patchbay.yaml
+*.local.yaml
+.env
+.env.*
+*.pfx
+*.pem
+*.key
+*.cer
+*.crt
+secrets/
+
+# Build
+node_modules/
+dist/
+coverage/
+.venv/
+__pycache__/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

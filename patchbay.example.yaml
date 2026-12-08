@@ -1,0 +1,17 @@
+# Patchbay config (EXAMPLE, placeholders only)
+# Copy to patchbay.yaml (gitignored). No credentials go in here.
+# Anything not listed is denied. Who may call Patchbay is set by AUTH_OWNERS, not here.
+
+connections:
+  club:
+    plug: microsoft-graph
+    tenantId: "clubexample.onmicrosoft.com"              # target tenant ID or domain
+    clientId: "22222222-2222-2222-2222-222222222222"     # app in the hosting tenant; no credential needed (D9)
+    mailboxes: ["secretary@club.example", "info@club.example"]
+    sites: ["https://clubexample.sharepoint.com/sites/Board"]
+    tools: [mail_search, mail_read, mail_thread, calendar_list, files_search, files_list, files_read, list_items]
+
+  # personal-gmail:            # gmail plug is planned (M5), not available yet
+  #   plug: gmail
+  #   email: "someone@gmail.com"
+  #   tools: [mail_search, mail_read, mail_thread]

@@ -1,0 +1,39 @@
+{
+  "name": "patchbay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-hosted remote MCP server that connects Claude to extra Microsoft 365 tenants and other services.",
+  "keywords": ["mcp", "mcp-server", "claude", "microsoft-365", "microsoft-graph", "entra-id", "azure-container-apps"],
+  "license": "MIT",
+  "repository": "github:Jwaegebaert/patchbay",
+  "homepage": "https://github.com/Jwaegebaert/patchbay#readme",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "start": "node dist/main.js",
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm run lint && npm test"
+  },
+  "dependencies": {
+    "@azure/identity": "^4.14.1",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "jose": "^6.2.17",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^22.20.5",
+    "eslint": "^10.15.0",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0",
+    "typescript-eslint": "^8.72.2",
+    "vitest": "^5.1.0"
+  }
+}
