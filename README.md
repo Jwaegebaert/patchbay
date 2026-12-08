@@ -1,5 +1,6 @@
 # Patchbay
-n[![CI](https://github.com/Jwaegebaert/patchbay/actions/workflows/ci.yml/badge.svg)](https://github.com/Jwaegebaert/patchbay/actions/workflows/ci.yml)
+
+[![CI](https://github.com/Jwaegebaert/patchbay/actions/workflows/ci.yml/badge.svg)](https://github.com/Jwaegebaert/patchbay/actions/workflows/ci.yml)
 
 A small, self-hosted [MCP](https://modelcontextprotocol.io) server that connects Claude to Microsoft 365 tenants its built-in connector can't reach: a second tenant, a club or side business, a shared mailbox elsewhere.
 
